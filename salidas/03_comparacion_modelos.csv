@@ -1,0 +1,3 @@
+"modelo","aic","r2_ajustado","error_medio_prueba","error_pct_prueba"
+"lineal",769.9,0.805,14.6,13.1
+"logaritmico",744,0.855,12.1,9.9

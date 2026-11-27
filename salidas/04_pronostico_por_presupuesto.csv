@@ -1,0 +1,6 @@
+"presupuesto_usd","leads_esperados","minimo_80","maximo_80","costo_por_lead_usd","costo_lead_adicional","fuera_de_rango"
+500,93,72,113,5.4,,FALSE
+1000,141,121,161,7.09,10.34,FALSE
+1500,169,149,190,8.86,17.67,FALSE
+2000,189,169,210,10.56,24.91,FALSE
+4000,238,217,259,16.82,41.35,TRUE
